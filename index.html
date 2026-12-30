@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080f1a">
+  <title>个人主页</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳至主要内容</a>
+  <header class="site-header" id="site-header"></header>
+  <main class="page-shell" id="main">
+    <div class="load-state" id="load-state" role="status">正在加载主页…</div>
+    <div id="page-content" hidden></div>
+  </main>
+  <footer class="site-footer" id="site-footer" hidden></footer>
+  <dialog class="work-dialog" id="work-dialog" aria-labelledby="dialog-title"></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <noscript>请启用 JavaScript，以加载主页内容。</noscript>
+</body>
+</html>

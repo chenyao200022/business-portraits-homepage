@@ -1,0 +1,30 @@
+{
+  "profile": {
+    "nickname": "商业人物局",
+    "douyinId": "68279437084",
+    "avatar": "avatar.jpg",
+    "bio": "每天3分钟，拆解一个商业人物真正改变命运的关键决策。",
+    "email": "jijames666@proton.me",
+    "douyinUrl": "https://v.douyin.com/7hmoLh4rto4/",
+    "socials": [
+      {
+        "name": "微信",
+        "value": "Chenyaowl158"
+      }
+    ]
+  },
+  "works": [
+    {
+      "id": "001",
+      "title": "孙宇晨早期最狠的一次决策，其实不是技术",
+      "description": "孙宇晨早期最狠的一次决策，其实不是技术。\n很多人输，不是因为做得不够好，而是因为根本没人知道你。",
+      "cover": "001.jpg",
+      "videoUrl": "https://v.douyin.com/m1En61o1KUQ/",
+      "likes": 12,
+      "comments": 1,
+      "date": "2026-12-30 21:33",
+      "tags": ["商业人物", "孙宇晨", "决策"],
+      "pinned": false
+    }
+  ]
+}
